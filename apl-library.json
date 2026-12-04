@@ -1,0 +1,20 @@
+{
+  "name": "docx2pdf",
+  "package": "docx2pdf",
+  "version": "1.0.0",
+  "title": "مكتبة docx2pdf — مكتبة docx2pdf للغة APL للغة APL",
+  "description": "مكتبة docx2pdf للغة APL. كلمات عربية للغة APL تلف حزمة docx2pdf.",
+  "entry": "docx2pdf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "docx2pdf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "docx2pdf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-docx2pdf"
+}
