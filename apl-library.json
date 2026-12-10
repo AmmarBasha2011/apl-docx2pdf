@@ -3,7 +3,7 @@
  "package": "docx2pdf",
  "version": "1.0.0",
  "title": "مكتبة docx2pdf للغة APL",
- "description": "مكتبة docx2pdf للغة APL. كلمات عربية للغة APL تلف حزمة docx2pdf.",
+ "description": "تحويل مستندات Word إلى PDF بأسماء عربية: حلّ المسارات وسطر الأوامر.",
  "entry": "docx2pdf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
